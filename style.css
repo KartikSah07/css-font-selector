@@ -1,0 +1,27 @@
+
+.container{
+    width: 50vw;         
+    margin-left:25vw;
+    margin-right:25vw;
+    margin-top: 10vh;     
+    margin-bottom: 10vh;  
+     
+}
+
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+
+.btn{
+    width: 100%;
+    display: block;
+    background: linear-gradient(135deg, #e3f11e, #05b90e);
+    font-size: 30px;
+    font-weight: 600;
+    padding: 2vh 2vw;   
+    border-radius: 5px;
+    cursor: pointer;
+}
